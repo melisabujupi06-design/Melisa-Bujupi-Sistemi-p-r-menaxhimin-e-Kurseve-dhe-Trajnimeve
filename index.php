@@ -102,9 +102,7 @@ $courses = $conn->query("
                 <h2 class="section-title">Featured courses</h2>
             </div>
 
-            <p class="course-heading-text">
-                Find the right course for your next step.
-            </p>
+            
         </div>
 
         <div class="course-grid">
